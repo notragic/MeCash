@@ -5,9 +5,9 @@ cd "$(dirname "$0")/.."
 # and its companion library to SwiftPM's default search paths.
 developer_dir="$(xcode-select -p)"
 frameworks="$developer_dir/Library/Developer/Frameworks"
-flags=()
+args=(--enable-swift-testing --disable-xctest)
 if [[ -d "$frameworks/Testing.framework" ]]; then
-  flags=(-Xswiftc -F -Xswiftc "$frameworks" -Xlinker -rpath -Xlinker "$frameworks"
+  args+=(-Xswiftc -F -Xswiftc "$frameworks" -Xlinker -rpath -Xlinker "$frameworks"
          -Xlinker -rpath -Xlinker "$developer_dir/Library/Developer/usr/lib")
 fi
-swift test --enable-swift-testing --disable-xctest "${flags[@]}" "$@"
+swift test "${args[@]}" "$@"
