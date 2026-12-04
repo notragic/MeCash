@@ -65,7 +65,7 @@ The ledger is `~/Library/Application Support/MeCash/ledger.json`. Before each su
 
 For isolated development, set `MECASH_DATA_DIR=/absolute/path`; the ledger will be placed in `<path>/MeCash/`. Preview bundles use a separate preferences identifier too. See [release and preview instructions](docs/RELEASING.md), [privacy](docs/PRIVACY.md), and [validation](docs/VALIDATION.md).
 
-GitHub Actions runs tests and packages an ad-hoc-signed build, without publishing a release. Public binary distribution still requires the publisher's Developer ID signing and Apple notarization. See [publishing](docs/PUBLISHING.md).
+GitHub Actions runs tests and packages an ad-hoc-signed build, without publishing a release. The downloadable public beta is ad-hoc signed and not notarized by Apple; macOS may warn about or block it. For general distribution, use Developer ID signing and Apple notarization. See [publishing](docs/PUBLISHING.md).
 
 ## License
 
