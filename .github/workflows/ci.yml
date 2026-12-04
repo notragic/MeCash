@@ -1,0 +1,25 @@
+name: macOS build and tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Toolchain
+        run: swift --version
+      - name: Tests
+        run: ./scripts/test.sh
+      - name: Package native app
+        run: ./scripts/build-app.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: MeCash-macOS-build
+          path: dist/MeCash-*.zip
+          if-no-files-found: error
