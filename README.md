@@ -12,6 +12,16 @@ A small native macOS app for income and expenses. A clean entry screen, local st
 
 By [notragic](https://t.me/notragic) · [Telegram](https://t.me/notragic) · [Instagram](https://www.instagram.com/notragic_/)
 
+## Interface
+
+Original release screenshots with demo data. Tags visible in these images have been removed from the current beta.
+
+| Light | Dark |
+| --- | --- |
+| ![Entry — light](docs/images/01-main-light.png) | ![Entry — dark](docs/images/01-main-dark.png) |
+| ![Monthly charts — light](docs/images/02-analytics-light.png) | ![Monthly charts — dark](docs/images/02-analytics-dark.png) |
+| ![History — light](docs/images/03-history-light.png) | ![History — dark](docs/images/03-history-dark.png) |
+
 ## Designed for macOS. Ready to make your own.
 
 Designed specifically for macOS, with design direction by a professional designer with **18 years of experience**. Native SwiftUI controls, keyboard-first entry, and a focused interface keep the app at home on the Mac.
